@@ -1,0 +1,44 @@
+services:
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama
+    ports: ["11435:11434"]
+    runtime: nvidia
+    volumes:
+      - /data/ollama:/root/.ollama
+    pull_policy: always
+    tty: true
+    restart: unless-stopped
+
+  relik:
+    image: "sapienzanlp/relik:latest"
+    command: ["--config", "relik-ie/relik-relation-extraction-large","--device","cuda"]
+    runtime: nvidia
+    ports:
+      - "12347:8000"
+  tp:
+    image: "factchecker/nebulatp:1.1.41"
+    volumes:
+      - ./:/rebel_output/NELA/claimwise_nela/"
+      - /data/hub:/data/hub
+      - ./logs:/data/hub
+      - ./linking_data:/data/linking
+
+    build: "."
+    ports:
+      - "5000:5000"
+
+    environment:
+      - RELIK_URL=http://relik:8000/api/relik
+      - OLLAMA_URL=http://ollama:11434/api/generate
+      - LFQA_URL=http://neamt1.cs.upb.de:6100/custom-pipeline
+      - log_level=INFO
+#      - dataset_path=/data/nebula/TripleExtraction/NebulaTripleExtraction/rebel_output/NELA/claimwise_nela/
+      - RUNNING_IN_DOCKER=True
+      - RABEL_INCLUDE=False
+      - KG_GEN_INCLUDE=False
+      - NER_TOOL=babelscape_ner
+      - EL_TOOL=mgenre_el
+      - MODEL=deepseek-r1:14b
+      - TEXT_TAG=coref_text_llm
