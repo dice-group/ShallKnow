@@ -62,7 +62,7 @@ language_data @ file:///home/conda/feedstock_root/build_artifacts/language-data_
 lightning-utilities==0.12.0
 litellm==1.63.7
 magicattr==0.1.6
-Mako==1.3.9
+Mako==1.3.11
 marisa-trie @ file:///home/conda/feedstock_root/build_artifacts/marisa-trie_1736178985876/work
 markdown-it-py @ file:///home/conda/feedstock_root/build_artifacts/markdown-it-py_1733250460757/work
 MarkupSafe==3.0.2
