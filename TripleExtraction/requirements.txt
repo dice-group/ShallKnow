@@ -60,7 +60,7 @@ kg-gen==0.1.6
 langcodes @ file:///home/conda/feedstock_root/build_artifacts/langcodes_1734376437639/work
 language_data @ file:///home/conda/feedstock_root/build_artifacts/language-data_1732032415021/work
 lightning-utilities==0.12.0
-litellm==1.63.7
+litellm==1.83.0
 magicattr==0.1.6
 Mako==1.3.9
 marisa-trie @ file:///home/conda/feedstock_root/build_artifacts/marisa-trie_1736178985876/work
