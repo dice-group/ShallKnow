@@ -148,7 +148,7 @@ typer-slim==0.15.2
 typing_extensions==4.12.2
 tzdata==2025.1
 ujson @ file:///home/conda/feedstock_root/build_artifacts/ujson_1724954402136/work
-urllib3==2.3.0
+urllib3==2.7.0
 wasabi @ file:///home/conda/feedstock_root/build_artifacts/wasabi_1740630716360/work
 weasel @ file:///home/conda/feedstock_root/build_artifacts/weasel_1734270156651/work
 Werkzeug==3.1.3
