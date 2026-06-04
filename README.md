@@ -212,8 +212,10 @@ location = {Dubrovnik, Croatia}
 ---
 
 ## 🙏 Acknowledgements
+
 This work is part of a project that has received funding from the German Federal Ministry of Education and Research (BMBF) within the project NEBULA (13N16364),
 the Ministry of Culture and Science of North Rhine-Westphalia (MKW NRW) within the project SAIL (NW21-059D), and the German Federal Ministry of Research, Technology and Space (BMFTR) within the project KI-Akademie OWL under the grant no 16IS24057B and project Learn2RAG under the grant no. 01MK250104.
+
 ---
 ---
 
