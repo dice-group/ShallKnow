@@ -193,14 +193,27 @@ Note: For **COPAAL**, please refer to the [COPAAL documentation](https://github.
 If you use ShallKnow in your research, please cite:
 
 ```bibtex
-# TODO
+@inproceedings{10.1007/978-3-032-25156-5_23,
+author = {Qudus, Umair and Pokharel, Neha and R\"{o}der, Michael and Ngomo, Axel-Cyrille Ngonga},
+title = {No Need to&nbsp;Be a&nbsp;Know-It-All: Fact Checking with&nbsp;Shallow Knowledge},
+year = {2026},
+isbn = {978-3-032-25155-8},
+publisher = {Springer-Verlag},
+address = {Berlin, Heidelberg},
+url = {https://doi.org/10.1007/978-3-032-25156-5_23},
+doi = {10.1007/978-3-032-25156-5_23},
+booktitle = {The Semantic Web: 23rd European Semantic Web Conference, ESWC 2026, Dubrovnik, Croatia, May 10–14, 2026, Proceedings, Part I},
+pages = {436–456},
+numpages = {21},
+keywords = {Automatic fact checking, Shallow knowledge, Information extraction, Open Information extraction, Knowledge graphs},
+location = {Dubrovnik, Croatia}
+}
 ```
 ---
 
 ## 🙏 Acknowledgements
-
-*To be added later.*
-
+This work is part of a project that has received funding from the German Federal Ministry of Education and Research (BMBF) within the project NEBULA (13N16364),
+the Ministry of Culture and Science of North Rhine-Westphalia (MKW NRW) within the project SAIL (NW21-059D), and the German Federal Ministry of Research, Technology and Space (BMFTR) within the project KI-Akademie OWL under the grant no 16IS24057B and project Learn2RAG under the grant no. 01MK250104.
 ---
 ---
 
