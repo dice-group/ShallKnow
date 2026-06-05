@@ -99,7 +99,7 @@ pandas==2.2.3
 preshed @ file:///home/conda/feedstock_root/build_artifacts/preshed_1728945655166/work
 propcache==0.3.0
 protobuf==3.20.0
-pyarrow==19.0.1
+pyarrow==23.0.1
 pycparser @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_pycparser_1733195786/work
 pydantic==2.10.6
 pydantic_core @ file:///home/conda/feedstock_root/build_artifacts/pydantic-core_1734571487232/work
