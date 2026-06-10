@@ -138,7 +138,7 @@ thinc==8.3.4
 threadpoolctl @ file:///croot/threadpoolctl_1719407800858/work
 tiktoken==0.9.0
 tokenizers==0.21.0
-torch==2.5.1
+torch==2.8.0
 torchmetrics==1.6.1
 tqdm @ file:///home/conda/feedstock_root/build_artifacts/tqdm_1735661334605/work
 transformers==4.49.0
