@@ -1,5 +1,5 @@
 aiohappyeyeballs==2.4.6
-aiohttp==3.11.13
+aiohttp==3.14.1
 aiosignal==1.3.2
 alembic==1.15.1
 annotated-types @ file:///home/conda/feedstock_root/build_artifacts/annotated-types_1733247046149/work
