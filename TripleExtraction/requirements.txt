@@ -126,7 +126,7 @@ shellingham @ file:///home/conda/feedstock_root/build_artifacts/shellingham_1733
 six==1.17.0
 smart-open @ file:///home/conda/feedstock_root/build_artifacts/smart_open_1734485076778/work/dist
 sniffio==1.3.1
-soupsieve==2.6
+soupsieve==2.8.4
 spacy @ file:///home/conda/feedstock_root/build_artifacts/spacy_1732449837498/work
 spacy-legacy @ file:///home/conda/feedstock_root/build_artifacts/spacy-legacy_1674550301837/work
 spacy-loggers @ file:///home/conda/feedstock_root/build_artifacts/spacy-loggers_1694527114282/work
